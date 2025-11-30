@@ -1,0 +1,12 @@
+These are the specific c6525-25g nodes used to collect the data in this directory.
+There's no need to try to recreate the cluster exactly (Cloudlab doesn't support that anyway),
+this is just for reference in case there are unexpected differences in results due to topology.
+
+node0 - amd168
+node1 - amd151
+node2 - amd198
+node3 - amd195
+node4 - amd194
+node5 - amd133
+node6 - amd188
+
